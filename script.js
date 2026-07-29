@@ -11,7 +11,7 @@ document.body.classList.contains("light-mode")
 
 });
 
-const text="PCB Design Engineer | Altium Designer | Electronics Engineer";
+const text = "PCB Design Engineer\nAltium Designer\nElectronics Engineer";
 
 let i=0;
 
@@ -19,7 +19,8 @@ function typing(){
 
 if(i<text.length){
 
-document.getElementById("typing").innerHTML+=text.charAt(i);
+document.getElementById("typing").innerHTML +=
+text.charAt(i) === "\n" ? "<br>" : text.charAt(i);
 
 i++;
 
